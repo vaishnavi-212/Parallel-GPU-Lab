@@ -1,0 +1,17 @@
+mechanism,threads,final_count,correct,time_seconds
+None,1,10000000,True,0.005004
+Critical,1,10000000,True,0.118714
+Atomic,1,10000000,True,0.066913
+Lock,1,10000000,True,0.114058
+None,2,5377108,False,0.011902
+Critical,2,10000000,True,0.223530
+Atomic,2,10000000,True,0.173430
+Lock,2,10000000,True,0.375308
+None,4,3686236,False,0.012978
+Critical,4,10000000,True,0.650692
+Atomic,4,10000000,True,0.223141
+Lock,4,10000000,True,0.927925
+None,8,2536938,False,0.016652
+Critical,8,10000000,True,0.814849
+Atomic,8,10000000,True,0.213809
+Lock,8,10000000,True,1.437090
