@@ -1,0 +1,27 @@
+# Compiled programs and profiler artifacts
+*.exe
+*.obj
+*.o
+*.out
+*.a
+*.so
+*.dll
+*.pdb
+*.nsys-rep
+*.ncu-rep
+*.sqlite
+trace_*.json
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+data/
+# Editor and operating system
+.DS_Store
+Thumbs.db
+.vscode/
+# Local secrets/configuration
+.env
+.env.*
