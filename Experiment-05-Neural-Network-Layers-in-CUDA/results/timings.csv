@@ -1,0 +1,6 @@
+metric,average_ms
+CPU forward,0.992305
+GPU kernels,0.027797
+Host to device,0.072805
+Device to host,0.042235
+GPU end-to-end,0.14637

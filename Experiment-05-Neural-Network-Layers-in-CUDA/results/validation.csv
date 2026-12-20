@@ -1,0 +1,5 @@
+test,result
+Matrix plus bias,PASS
+ReLU,PASS
+Stable sigmoid,PASS
+Full forward pass,PASS
