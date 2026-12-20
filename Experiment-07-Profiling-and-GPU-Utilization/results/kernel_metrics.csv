@@ -1,0 +1,8 @@
+metric,percent
+Compute SM throughput,79.06
+Memory throughput,56.38
+L1/TEX throughput,57.41
+L2 throughput,29.49
+DRAM throughput,13.81
+Achieved occupancy,16.5
+Theoretical occupancy,16.67

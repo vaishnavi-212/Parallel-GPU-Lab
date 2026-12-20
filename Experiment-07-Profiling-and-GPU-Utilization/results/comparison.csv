@@ -1,0 +1,9 @@
+metric,unit,baseline,optimized
+End-to-end time,s,4.012631,1.86631
+Time per batch,ms,20.063154,9.331552
+Throughput,batches/s,49.842612,107.16331
+Trace activity window,ms,207.901,107.32
+Kernel busy/window,%,43.45,87.48
+Copy/kernel overlap,ms,0,40.078
+Kernel gaps >50 us,count,9,0
+Copy intervals union,ms,109.875,50.628
