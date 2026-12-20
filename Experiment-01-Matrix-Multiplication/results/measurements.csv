@@ -1,0 +1,14 @@
+method,size,configuration,timing_scope,seconds,provenance
+Sequential,4000,O2,historical reported elapsed,445.289196,earlier student screenshot
+Sequential,4000,O3,historical reported elapsed,237.019701,earlier student screenshot
+OpenMP,4000,8 threads run 1,historical reported elapsed,194.828433,earlier student screenshot
+OpenMP,4000,8 threads run 2,historical reported elapsed,207.271682,earlier student screenshot
+MPI,4000,4 ranks 4 VMs,historical reported elapsed,287.37254,earlier student screenshot
+CUDA,128,FP32 RTX 5060 Ti,H2D,0.000180288,2026-12-20 capture
+CUDA,128,FP32 RTX 5060 Ti,kernel,0.000290048,2026-12-20 capture
+CUDA,128,FP32 RTX 5060 Ti,D2H,8.7136e-05,2026-12-20 capture
+CUDA,128,FP32 RTX 5060 Ti,total CUDA phase,0.0005574719999999999,2026-12-20 capture
+CUDA,4000,FP32 RTX 5060 Ti,H2D,0.023020831999999998,2026-12-20 capture
+CUDA,4000,FP32 RTX 5060 Ti,kernel,0.091808189,2026-12-20 capture
+CUDA,4000,FP32 RTX 5060 Ti,D2H,0.014210208,2026-12-20 capture
+CUDA,4000,FP32 RTX 5060 Ti,total CUDA phase,0.12903923,2026-12-20 capture
