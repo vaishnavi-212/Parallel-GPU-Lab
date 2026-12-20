@@ -1,0 +1,16 @@
+method,threads,run,seconds
+Sequential,1,1,0.450762
+Sequential,1,2,0.449018
+Sequential,1,3,0.455519
+Sequential,1,4,0.460767
+Sequential,1,5,0.456046
+Pthreads,1,1,0.454794
+Pthreads,2,1,0.231283
+Pthreads,4,1,0.146045
+Pthreads,6,1,0.10532
+Pthreads,16,1,0.063272
+OpenMP,1,1,0.453793
+OpenMP,2,1,0.233525
+OpenMP,4,1,0.142169
+OpenMP,6,1,0.104773
+OpenMP,16,1,0.078773
